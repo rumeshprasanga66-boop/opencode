@@ -119,21 +119,21 @@ export const dict = {
 
   "home.what.title": "OpenWriterとは？",
   "home.what.body":
-    "OpenWriterは、TUI、IDE、またはデスクトップでのコード作成を支援するオープンソースのエージェントです。",
-  "home.what.lsp.title": "LSP対応",
-  "home.what.lsp.body": "LLMに適したLSPを自動的に読み込みます",
-  "home.what.multiSession.title": "マルチセッション",
-  "home.what.multiSession.body": "同じプロジェクトで複数のエージェントを並行実行できます",
-  "home.what.shareLinks.title": "共有リンク",
-  "home.what.shareLinks.body": "参照やデバッグのために、任意のセッションへのリンクを共有できます",
-  "home.what.copilot.title": "GitHub Copilot",
-  "home.what.copilot.body": "GitHubでログインしてCopilotアカウントを利用できます",
-  "home.what.chatgptPlus.title": "ChatGPT Plus/Pro",
-  "home.what.chatgptPlus.body": "OpenAIでログインしてChatGPT PlusまたはProアカウントを利用できます",
-  "home.what.anyModel.title": "あらゆるモデル",
-  "home.what.anyModel.body": "Models.dev経由で75以上のLLMプロバイダーに対応（ローカルモデル含む）",
-  "home.what.anyEditor.title": "あらゆるエディタ",
-  "home.what.anyEditor.body": "TUIインターフェース、デスクトップアプリ、IDE拡張機能として利用できます",
+    "OpenWriter は、ブラウザ、デスクトップ、エディターで調査・執筆・公開を支援するオープンソースのエージェントです。",
+  "home.what.lsp.title": "記事執筆",
+  "home.what.lsp.body": "ブリーフ、アウトライン、またはアイデアから長文記事を下書き",
+  "home.what.multiSession.title": "AI ヒューマナイズ",
+  "home.what.multiSession.body": "意味と事実を保ちながら、AI の下書きをあなたの声で書き直す",
+  "home.what.shareLinks.title": "SEO ライティング",
+  "home.what.shareLinks.body": "検索ブリーフ、メタデータ、構造化された下書きを一度に作成",
+  "home.what.copilot.title": "文法校正",
+  "home.what.copilot.body": "あなたのスタイルを損なわずに、文法、明瞭さ、一貫性を修正",
+  "home.what.chatgptPlus.title": "コンテンツとドメインの調査",
+  "home.what.chatgptPlus.body": "最初の一文を書く前に、情報源、ドメインの文脈、読者メモを集める",
+  "home.what.anyModel.title": "画像の理解と生成",
+  "home.what.anyModel.body": "スクリーンショット、グラフ、参考資料を読み取り、補助画像を生成",
+  "home.what.anyEditor.title": "編集ワークフロー",
+  "home.what.anyEditor.body": "下書きをレビュー、ヒューマナイズ、公開準備へと進める",
   "home.what.readDocs": "ドキュメントを読む",
 
   "home.growth.title": "オープンソースのAIコーディングエージェント",
@@ -151,21 +151,21 @@ export const dict = {
 
   "home.faq.q1": "OpenWriterとは？",
   "home.faq.a1":
-    "OpenWriterは、任意のAIモデルでコードの作成・実行を支援するオープンソースのエージェントです。TUIベースのインターフェース、デスクトップアプリ、IDE拡張として利用できます。",
+    "OpenWriter は、任意の AI モデルで調査・執筆・公開を支援するオープンソースのエージェントです。ブラウザ、デスクトップアプリ、エディター拡張として利用できます。",
   "home.faq.q2": "OpenWriterの使い方は？",
   "home.faq.a2.before": "最も簡単な始め方は",
   "home.faq.a2.link": "イントロを読む",
   "home.faq.q3": "OpenWriterには追加のAIサブスクリプションが必要ですか？",
   "home.faq.a3.p1": "必ずしも必要ではありません。OpenWriterには、アカウント不要で使える無料モデルが含まれています。",
   "home.faq.a3.p2.beforeZen": "これらに加えて、",
-  "home.faq.a3.p2.afterZen": " アカウントを作成することで、人気のコーディングモデルを利用できます。",
+  "home.faq.a3.p2.afterZen": "アカウントを作成すると、人気のライティングモデルを利用できます。",
   "home.faq.a3.p3":
     "Zenの利用を推奨していますが、OpenWriterはOpenAI、GitHub Copilot、xAIなどの主要プロバイダーにも対応しています。",
   "home.faq.a3.p4.beforeLocal": "さらに、",
   "home.faq.a3.p4.localLink": "ローカルモデル",
   "home.faq.q4": "既存のAIサブスクリプションをOpenWriterで使えますか？",
   "home.faq.a4.p1":
-    "はい、OpenWriterは主要プロバイダーのサブスクリプションプランに対応しています。Claude Pro/Max、ChatGPT Plus/Pro、GitHub Copilotのサブスクリプションを利用できます。",
+    "はい。OpenWriter は主要プロバイダーのサブスクリプションプランをサポートしています。Claude Pro/Max、ChatGPT Plus/Pro、その他の対応プロバイダーのサブスクリプションを利用できます。",
   "home.faq.q5": "TUIだけで使えますか？",
   "home.faq.a5.beforeDesktop": "もう違います！OpenWriterは今は",
   "home.faq.a5.desktop": "デスクトップ",
@@ -187,9 +187,9 @@ export const dict = {
   "home.faq.a8.p3":
     "のもとで公開されており、誰でも使用、変更、開発への参加ができます。コミュニティの誰でもissueを起こしたり、pull requestを送ったり、機能を拡張できます。",
 
-  "home.zenCta.title": "コーディングエージェント向けの信頼できる最適化モデル",
+  "home.zenCta.title": "ライティングエージェント向けの信頼できる最適化モデル",
   "home.zenCta.body":
-    "Zenは、OpenWriterがコーディングエージェント向けにテスト・ベンチマーク済みのAIモデルを厳選して提供します。プロバイダー間の性能・品質のブレを気にせず、検証済みのモデルを利用できます。",
+    "Zen は、OpenWriter がライティングエージェント向けにテストとベンチマークを行った厳選された AI モデルを提供します。プロバイダー間の性能や品質のばらつきを気にせず、検証済みのモデルを使用できます。",
   "home.zenCta.link": "Zenについて知る",
 
   "zen.title": "OpenWriter Zen | コーディングエージェント向けの信頼できる最適化モデル",

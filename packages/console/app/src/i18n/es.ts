@@ -119,21 +119,21 @@ export const dict = {
 
   "home.what.title": "¿Qué es OpenWriter?",
   "home.what.body":
-    "OpenWriter es un agente de código abierto que te ayuda a escribir código en tu TUI, IDE o programadorio.",
-  "home.what.lsp.title": "LSP habilitado",
-  "home.what.lsp.body": "Carga automáticamente los LSPs correctos para el LLM",
-  "home.what.multiSession.title": "Multi-sesión",
-  "home.what.multiSession.body": "Inicia múltiples agentes en paralelo en el mismo proyecto",
-  "home.what.shareLinks.title": "Compartir enlaces",
-  "home.what.shareLinks.body": "Comparte un enlace a cualquier sesión para referencia o depuración",
-  "home.what.copilot.title": "GitHub Copilot",
-  "home.what.copilot.body": "Inicia sesión con GitHub para usar tu cuenta de Copilot",
-  "home.what.chatgptPlus.title": "ChatGPT Plus/Pro",
-  "home.what.chatgptPlus.body": "Inicia sesión con OpenAI para usar tu cuenta de ChatGPT Plus o Pro",
-  "home.what.anyModel.title": "Cualquier modelo",
-  "home.what.anyModel.body": "Más de 75 proveedores de LLM a través de Models.dev, incluyendo modelos locales",
-  "home.what.anyEditor.title": "Cualquier IDE",
-  "home.what.anyEditor.body": "Disponible como interfaz de TUI, aplicación de programadorio y extensión de IDE",
+    "OpenWriter es un agente de código abierto que te ayuda a investigar, escribir y publicar en tu navegador, escritorio o editor.",
+  "home.what.lsp.title": "Redacción de artículos",
+  "home.what.lsp.body": "Redacta artículos largos a partir de un brief, un esquema o una idea",
+  "home.what.multiSession.title": "Humanización con IA",
+  "home.what.multiSession.body": "Reescribe borradores de IA con tu voz sin perder el significado ni los hechos",
+  "home.what.shareLinks.title": "Redacción SEO",
+  "home.what.shareLinks.body": "Crea briefs de búsqueda, metadatos y borradores estructurados en una sola pasada",
+  "home.what.copilot.title": "Corrección gramatical",
+  "home.what.copilot.body": "Corrige gramática, claridad y coherencia sin aplanar tu estilo",
+  "home.what.chatgptPlus.title": "Investigación de contenido y dominio",
+  "home.what.chatgptPlus.body": "Reúne fuentes, contexto del dominio y notas de audiencia antes de la primera frase",
+  "home.what.anyModel.title": "Comprensión y generación de imágenes",
+  "home.what.anyModel.body": "Lee capturas de pantalla, gráficos y referencias, y genera imágenes de apoyo",
+  "home.what.anyEditor.title": "Flujos editoriales",
+  "home.what.anyEditor.body": "Lleva los borradores por revisión, humanización y preparación para publicar",
   "home.what.readDocs": "Leer documentación",
 
   "home.growth.title": "El agente de codificación IA de código abierto",
@@ -151,7 +151,7 @@ export const dict = {
 
   "home.faq.q1": "¿Qué es OpenWriter?",
   "home.faq.a1":
-    "OpenWriter es un agente de código abierto que te ayuda a escribir y ejecutar código con cualquier modelo de IA. Está disponible como interfaz de TUI, aplicación de programadorio o extensión de IDE.",
+    "OpenWriter es un agente de código abierto que te ayuda a investigar, escribir y publicar con cualquier modelo de IA. Está disponible como navegador, aplicación de escritorio o extensión de editor.",
   "home.faq.q2": "¿Cómo uso OpenWriter?",
   "home.faq.a2.before": "La forma más fácil de empezar es leer la",
   "home.faq.a2.link": "introducción",
@@ -160,14 +160,14 @@ export const dict = {
     "No necesariamente, OpenWriter viene con un conjunto de modelos gratuitos que puedes usar sin crear una cuenta.",
   "home.faq.a3.p2.beforeZen":
     "Aparte de estos, puedes usar cualquiera de los modelos de codificación populares creando una cuenta de",
-  "home.faq.a3.p2.afterZen": ".",
+  "home.faq.a3.p2.afterZen": "cuenta para usar modelos de redacción populares.",
   "home.faq.a3.p3":
     "Aunque animamos a los usuarios a usar Zen, OpenWriter también funciona con todos los proveedores populares como OpenAI, GitHub Copilot, xAI, etc.",
   "home.faq.a3.p4.beforeLocal": "Incluso puedes conectar tus",
   "home.faq.a3.p4.localLink": "modelos locales",
   "home.faq.q4": "¿Puedo usar mis suscripciones de IA existentes con OpenWriter?",
   "home.faq.a4.p1":
-    "Sí, OpenWriter soporta planes de suscripción de los principales proveedores. Puedes usar tus suscripciones de Claude Pro/Max, ChatGPT Plus/Pro o GitHub Copilot.",
+    "Sí, OpenWriter admite planes de suscripción de todos los principales proveedores. Puedes usar tu suscripción de Claude Pro/Max, ChatGPT Plus/Pro u otro proveedor compatible.",
   "home.faq.q5": "¿Solo puedo usar OpenWriter en la TUI?",
   "home.faq.a5.beforeDesktop": "¡Ya no! OpenWriter ahora está disponible como una aplicación para tu",
   "home.faq.a5.desktop": "programadorio",
@@ -190,9 +190,9 @@ export const dict = {
   "home.faq.a8.p3":
     ", lo que significa que cualquiera puede usar, modificar o contribuir a su desarrollo. Cualquiera de la comunidad puede abrir problemas, enviar solicitudes de extracción y extender la funcionalidad.",
 
-  "home.zenCta.title": "Accede a modelos optimizados y confiables para agentes de codificación",
+  "home.zenCta.title": "Modelos optimizados y fiables para agentes de redacción",
   "home.zenCta.body":
-    "Zen te da acceso a un conjunto seleccionado de modelos de IA que OpenWriter ha probado y evaluado específicamente para agentes de codificación. No necesitas preocuparte por el rendimiento y la calidad inconsistentes entre proveedores, usa modelos validados que funcionan.",
+    "Zen te da acceso a una selección de modelos de IA que OpenWriter ha probado y evaluado específicamente para agentes de redacción. No te preocupes por el rendimiento y la calidad inconsistentes entre proveedores; usa modelos validados que funcionan.",
   "home.zenCta.link": "Aprende sobre Zen",
 
   "zen.title":

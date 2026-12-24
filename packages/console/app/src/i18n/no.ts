@@ -119,21 +119,21 @@ export const dict = {
   "home.install.ariaLabel": "Installeringsalternativer",
 
   "home.what.title": "Hva er OpenWriter?",
-  "home.what.body": "OpenWriter er en åpen kildekode-agent som hjelper deg å skrive kode i TUI, IDE eller desktop.",
-  "home.what.lsp.title": "LSP aktivert",
-  "home.what.lsp.body": "Laster automatisk de riktige LSP-ene for LLM-en",
-  "home.what.multiSession.title": "Multi-sesjon",
-  "home.what.multiSession.body": "Start flere agenter parallelt på samme prosjekt",
-  "home.what.shareLinks.title": "Del lenker",
-  "home.what.shareLinks.body": "Del en lenke til en sesjon for referanse eller feilsøking",
-  "home.what.copilot.title": "GitHub Copilot",
-  "home.what.copilot.body": "Logg inn med GitHub for å bruke Copilot-kontoen din",
-  "home.what.chatgptPlus.title": "ChatGPT Plus/Pro",
-  "home.what.chatgptPlus.body": "Logg inn med OpenAI for å bruke ChatGPT Plus- eller Pro-kontoen din",
-  "home.what.anyModel.title": "Hvilken som helst modell",
-  "home.what.anyModel.body": "75+ LLM-leverandører via Models.dev, inkludert lokale modeller",
-  "home.what.anyEditor.title": "Hvilken som helst IDE",
-  "home.what.anyEditor.body": "Tilgjengelig som TUIgrensesnitt, desktop-app og IDE-utvidelse",
+  "home.what.body": "OpenWriter er en åpen kildekode-agent som hjelper deg å undersøke, skrive og publisere i nettleseren, på skrivebordet eller i editoren.",
+  "home.what.lsp.title": "Artikkelskriving",
+  "home.what.lsp.body": "Skriv lange artikler fra en brief, en disposisjon eller en idé",
+  "home.what.multiSession.title": "AI-humanisering",
+  "home.what.multiSession.body": "Skriv om AI-utkast med din stemme mens mening og fakta bevares",
+  "home.what.shareLinks.title": "SEO-skriving",
+  "home.what.shareLinks.body": "Bygg søkebriefer, metadata og strukturerte utkast i én gjennomgang",
+  "home.what.copilot.title": "Grammatikkorrektur",
+  "home.what.copilot.body": "Rett grammatikk, klarhet og konsistens uten å gjøre stilen din flat",
+  "home.what.chatgptPlus.title": "Innholds- og domeneforskning",
+  "home.what.chatgptPlus.body": "Samle kilder, domenekontekst og publikumsnotater før den første setningen",
+  "home.what.anyModel.title": "Bildeforståelse og -generering",
+  "home.what.anyModel.body": "Les skjermbilder, diagrammer og referanser, og generer støttebilder",
+  "home.what.anyEditor.title": "Redaksjonelle arbeidsflyter",
+  "home.what.anyEditor.body": "Før utkast gjennom gjennomgang, humanisering og publiseringsforberedelse",
   "home.what.readDocs": "Les dokumentasjonen",
 
   "home.growth.title": "Den åpne kildekode AI-kodingsagenten",
@@ -151,7 +151,7 @@ export const dict = {
 
   "home.faq.q1": "Hva er OpenWriter?",
   "home.faq.a1":
-    "OpenWriter er en åpen kildekode-agent som hjelper deg å skrive og kjøre kode med hvilken som helst AI-modell. Den er tilgjengelig som TUIgrensesnitt, desktop-app eller IDE-utvidelse.",
+    "OpenWriter er en åpen kildekode-agent som hjelper deg å undersøke, skrive og publisere med hvilken som helst AI-modell. Den finnes som nettleser, skrivebordsapp eller editor-utvidelse.",
   "home.faq.q2": "Hvordan bruker jeg OpenWriter?",
   "home.faq.a2.before": "Den enkleste måten å komme i gang på er å lese",
   "home.faq.a2.link": "introen",
@@ -159,14 +159,14 @@ export const dict = {
   "home.faq.a3.p1":
     "Ikke nødvendigvis. OpenWriter kommer med et sett gratis modeller du kan bruke uten å opprette en konto.",
   "home.faq.a3.p2.beforeZen": "I tillegg kan du bruke populære kodemodeller ved å opprette en",
-  "home.faq.a3.p2.afterZen": " konto.",
+  "home.faq.a3.p2.afterZen": "konto for å bruke populære skrivemodeller.",
   "home.faq.a3.p3":
     "Vi oppfordrer til å bruke Zen, men OpenWriter fungerer også med populære leverandører som OpenAI, GitHub Copilot, xAI osv.",
   "home.faq.a3.p4.beforeLocal": "Du kan til og med koble til dine",
   "home.faq.a3.p4.localLink": "lokale modeller",
   "home.faq.q4": "Kan jeg bruke mine eksisterende AI-abonnementer med OpenWriter?",
   "home.faq.a4.p1":
-    "Ja, OpenWriter støtter abonnementer fra alle store leverandører. Du kan bruke Claude Pro/Max, ChatGPT Plus/Pro eller GitHub Copilot-abonnementer.",
+    "Ja, OpenWriter støtter abonnementer fra alle store leverandører. Du kan bruke Claude Pro/Max-, ChatGPT Plus/Pro- eller et annet støttet leverandørabonnement.",
   "home.faq.q5": "Kan jeg bare bruke OpenWriter i TUIen?",
   "home.faq.a5.beforeDesktop": "Ikke lenger! OpenWriter er nå tilgjengelig som en app for",
   "home.faq.a5.desktop": "desktop",
@@ -188,9 +188,9 @@ export const dict = {
   "home.faq.a8.p3":
     ", som betyr at hvem som helst kan bruke, endre eller bidra til utviklingen. Alle i communityet kan opprette issues, sende inn pull requests og utvide funksjonalitet.",
 
-  "home.zenCta.title": "Få tilgang til pålitelige, optimaliserte modeller for kodeagenter",
+  "home.zenCta.title": "Pålitelige, optimaliserte modeller for skriveagenter",
   "home.zenCta.body":
-    "Zen gir deg tilgang til et håndplukket sett med AI-modeller som OpenWriter har testet og benchmarked spesielt for kodeagenter. Du slipper å bekymre deg for ujevn ytelse og kvalitet på tvers av leverandører; bruk validerte modeller som fungerer.",
+    "Zen gir tilgang til et håndplukket sett AI-modeller som OpenWriter har testet og benchmarket spesielt for skriveagenter. Du trenger ikke bekymre deg for svingende ytelse og kvalitet hos ulike leverandører – bruk validerte modeller som fungerer.",
   "home.zenCta.link": "Les om Zen",
 
   "zen.title": "OpenWriter Zen | Et kuratert sett med pålitelige, optimaliserte modeller for kodeagenter",

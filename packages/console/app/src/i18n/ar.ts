@@ -118,21 +118,21 @@ export const dict = {
   "home.install.ariaLabel": "خيارات التثبيت",
 
   "home.what.title": "ما هو OpenWriter؟",
-  "home.what.body": "OpenWriter وكيل مفتوح المصدر يساعدك على برمجة الكود في TUI، IDE، أو سطح المكتب.",
-  "home.what.lsp.title": "دعم LSP",
-  "home.what.lsp.body": "يحمّل تلقائيًا موافقات LSP المناسبة للـ LLM",
-  "home.what.multiSession.title": "جلسات متعددة",
-  "home.what.multiSession.body": "ابدأ عدة وكلاء بالتوازي على نفس المشروع",
-  "home.what.shareLinks.title": "روابط المشاركة",
-  "home.what.shareLinks.body": "شارك رابطًا لأي جلسة للرجوع إليها أو لتصحيح الأخطاء",
-  "home.what.copilot.title": "GitHub Copilot",
-  "home.what.copilot.body": "سجّل الدخول بـ GitHub لاستخدام حسابك في Copilot",
-  "home.what.chatgptPlus.title": "ChatGPT Plus/Pro",
-  "home.what.chatgptPlus.body": "سجّل الدخول بـ OpenAI لاستخدام حسابك في ChatGPT Plus أو Pro",
-  "home.what.anyModel.title": "أي نموذج",
-  "home.what.anyModel.body": "75+ مزوّد LLM عبر Models.dev، بما في ذلك النماذج المحلية",
-  "home.what.anyEditor.title": "أي محرر",
-  "home.what.anyEditor.body": "متاح كواجهة طرفية، وتطبيق سطح مكتب، وامتداد IDE",
+  "home.what.body": "OpenWriter هو وكيل مفتوح المصدر يساعدك على البحث والكتابة والنشر في المتصفح أو سطح المكتب أو المحرر.",
+  "home.what.lsp.title": "كتابة المقالات",
+  "home.what.lsp.body": "اكتب مقالات طويلة من موجز أو مخطط أو فكرة أولية",
+  "home.what.multiSession.title": "إضفاء الطابع الإنساني بالذكاء الاصطناعي",
+  "home.what.multiSession.body": "أعد كتابة مسودات الذكاء الاصطناعي بصوتك مع الحفاظ على المعنى والحقائق",
+  "home.what.shareLinks.title": "الكتابة لمحركات البحث",
+  "home.what.shareLinks.body": "أنشئ موجزات البحث والبيانات الوصفية والمسودات المنظمة في تمريرة واحدة",
+  "home.what.copilot.title": "تصحيح القواعد",
+  "home.what.copilot.body": "صحح القواعد والوضوح والاتساق دون تسطيح أسلوبك",
+  "home.what.chatgptPlus.title": "بحث المحتوى والمجال",
+  "home.what.chatgptPlus.body": "اجمع المصادر وسياق المجال وملاحظات الجمهور قبل الجملة الأولى",
+  "home.what.anyModel.title": "فهم الصور وتوليدها",
+  "home.what.anyModel.body": "اقرأ لقطات الشاشة والمخططات والمراجع، ثم أنشئ صورًا داعمة",
+  "home.what.anyEditor.title": "سير العمل التحريري",
+  "home.what.anyEditor.body": "مرر المسودات عبر المراجعة والإنسانية والتحضير للنشر",
   "home.what.readDocs": "اقرأ الوثائق",
 
   "home.growth.title": "وكيل برمجة بالذكاء الاصطناعي مفتوح المصدر",
@@ -149,7 +149,7 @@ export const dict = {
 
   "home.faq.q1": "ما هو OpenWriter؟",
   "home.faq.a1":
-    "OpenWriter وكيل مفتوح المصدر يساعدك على برمجة وتشغيل الكود مع أي نموذج ذكاء اصطناعي. متاح كواجهة طرفية، وتطبيق سطح مكتب، أو امتداد IDE.",
+    "OpenWriter هو وكيل مفتوح المصدر يساعدك على البحث والكتابة والنشر باستخدام أي نموذج ذكاء اصطناعي. يتوفر كمتصفح أو تطبيق سطح مكتب أو امتداد محرر.",
   "home.faq.q2": "كيف أستخدم OpenWriter؟",
   "home.faq.a2.before": "أسهل طريقة للبدء هي قراءة",
   "home.faq.a2.link": "المقدمة",
@@ -157,14 +157,14 @@ export const dict = {
   "home.faq.a3.p1":
     "ليس بالضرورة، فـ OpenWriter يأتي مع مجموعة من النماذج المجانية التي تستطيع استخدامها دون إنشاء حساب.",
   "home.faq.a3.p2.beforeZen": "وبخلاف ذلك، يمكنك استخدام أي من نماذج البرمجة الشائعة بإنشاء حساب",
-  "home.faq.a3.p2.afterZen": ".",
+  "home.faq.a3.p2.afterZen": "لحساب لاستخدام نماذج الكتابة الشائعة.",
   "home.faq.a3.p3":
     "مع أننا نشجّع المستخدمين على استخدام Zen، فإن OpenWriter يعمل أيضًا مع كل المزودين الشائعين مثل OpenAI، GitHub Copilot، xAI إلخ.",
   "home.faq.a3.p4.beforeLocal": "ويمكنك أيضًا ربط",
   "home.faq.a3.p4.localLink": "النماذج المحلية",
   "home.faq.q4": "هل يمكنني استخدام اشتراكاتي الحالية مع OpenWriter؟",
   "home.faq.a4.p1":
-    "نعم، يدعم OpenWriter خطط الاشتراك من كل المزودين الرئيسيين. يمكنك استخدام اشتراكات Claude Pro/Max، ChatGPT Plus/Pro، أو GitHub Copilot.",
+    "نعم، يدعم OpenWriter خطط الاشتراك من جميع المزودين الرئيسيين. يمكنك استخدام اشتراك Claude Pro/Max أو ChatGPT Plus/Pro أو أي مزود مدعوم آخر.",
   "home.faq.q5": "هل يمكنني استخدام OpenWriter في TUI فقط؟",
   "home.faq.a5.beforeDesktop": "ليس بعد الآن! OpenWriter متاح الآن كتطبيق لـ",
   "home.faq.a5.desktop": "سطح المكتب",
@@ -186,9 +186,9 @@ export const dict = {
   "home.faq.a8.p3":
     "، مما يعني أن أي شخص يستطيع استخدامه أو تعديله أو المساهمة في تطويره. يمكن لأي شخص من المجتمع فتح قضايا، وتقديم طلبات سحب، وتوسيع الوظائف.",
 
-  "home.zenCta.title": "وصول لنماذج محسنة وموثوقة لوكلاء البرمجة",
+  "home.zenCta.title": "نماذج موثوقة ومحسّنة لوكلاء الكتابة",
   "home.zenCta.body":
-    "يمنحك Zen الوصول إلى مجموعة مختارة بعناية من نماذج الذكاء الاصطناعي التي اختبرها OpenWriter وقاس أداءها خصيصًا لوكلاء البرمجة. لا حاجة للقلق بشأن اختلاف الأداء والجودة بين المزودين، استخدم نماذج محققة تعمل بكفاءة.",
+    "يمنحك Zen مجموعة مختارة من نماذج الذكاء الاصطناعي التي اختبرها OpenWriter وقاسها خصيصًا لوكلاء الكتابة. لا تقلق بشأن تفاوت الأداء والجودة بين المزودين، واستخدم نماذج مُتحقق منها.",
   "home.zenCta.link": "تعرف على Zen",
 
   "zen.title": "OpenWriter Zen | مجموعة منسقة من النماذج المحسنة والموثوقة لوكلاء البرمجة",

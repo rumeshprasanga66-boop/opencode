@@ -28,11 +28,22 @@ export async function statsProxy(evt: APIEvent) {
   requestHeaders.set(LOCALE_HEADER, locale)
   requestHeaders.set("accept-language", tag(locale))
 
-  const response = await fetch(targetUrl, {
-    method: req.method,
-    headers: requestHeaders,
-    body: req.body,
-  })
+  let response: Response
+  try {
+    response = await fetch(targetUrl, {
+      method: req.method,
+      headers: requestHeaders,
+      body: req.body,
+    })
+  } catch {
+    return new Response(dataUnavailableHtml(locale), {
+      status: 200,
+      headers: {
+        "content-type": "text/html; charset=utf-8",
+        "cache-control": "no-store",
+      },
+    })
+  }
 
   if (!response.headers.get("content-type")?.includes("text/html")) return response
 
@@ -120,4 +131,32 @@ function appendVary(headers: Headers, ...values: string[]) {
       )
       .join(", "),
   )
+}
+
+function dataUnavailableHtml(locale: ReturnType<typeof localeFromRequest>) {
+  const docs = route(locale, "/docs")
+  return `<!doctype html>
+<html lang="${tag(locale)}">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>OpenWriter | Data</title>
+    <style>
+      :root { color-scheme: light dark; }
+      body { margin: 0; font-family: ui-monospace, SFMono-Regular, Menlo, monospace; background: #fafafa; color: #171717; }
+      main { max-width: 720px; margin: 0 auto; padding: 96px 24px; }
+      h1 { font-size: 28px; letter-spacing: -0.03em; margin: 0 0 16px; }
+      p { line-height: 1.6; color: #525252; margin: 0 0 12px; }
+      a { color: inherit; text-decoration: underline; text-underline-offset: 3px; }
+      @media (prefers-color-scheme: dark) { body { background: #111; color: #f5f5f5; } p { color: #a3a3a3; } }
+    </style>
+  </head>
+  <body>
+    <main>
+      <h1>Usage data is temporarily unavailable</h1>
+      <p>The OpenWriter data service is not reachable right now. The rest of the site is still available.</p>
+      <p><a href="/">Return home</a> · <a href="${docs}">Read the docs</a></p>
+    </main>
+  </body>
+</html>`
 }
