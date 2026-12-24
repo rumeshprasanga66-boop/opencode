@@ -1,15 +1,15 @@
 ---
 title: Intro
-description: Get started with OpenCode.
+description: Get started with OpenWriter.
 ---
 
 import { Tabs, TabItem } from "@astrojs/starlight/components"
 import config from "../../../config.mjs"
 export const console = config.console
 
-[**OpenCode**](/) is an open source AI coding agent. It's available as a terminal-based interface, desktop app, or IDE extension.
+[**OpenWriter**](/) is an open source AI writing agent. It's available as a browser workspace, desktop app, or editor extension.
 
-![OpenCode TUI with the opencode theme](../../assets/lander/screenshot.png)
+![OpenWriter workspace with the paper theme](../../assets/lander/screenshot.png)
 
 Let's get started.
 
@@ -17,9 +17,9 @@ Let's get started.
 
 #### Prerequisites
 
-To use OpenCode in your terminal, you'll need:
+To use OpenWriter, you'll need:
 
-1. A modern terminal emulator like:
+1. A modern browser, the desktop app, or a terminal emulator like:
    - [WezTerm](https://wezterm.org), cross-platform
    - [Alacritty](https://alacritty.org), cross-platform
    - [Ghostty](https://ghostty.org), Linux and macOS
@@ -31,10 +31,10 @@ To use OpenCode in your terminal, you'll need:
 
 ## Install
 
-The easiest way to install OpenCode is through the install script.
+The easiest way to install OpenWriter is through the install script.
 
 ```bash
-curl -fsSL https://opencode.ai/install | bash
+curl -fsSL https://openwriter.ai/install | bash
 ```
 
 You can also install it with the following commands:
@@ -79,7 +79,7 @@ You can also install it with the following commands:
   brew install anomalyco/tap/opencode
   ```
 
-  > We recommend using the OpenCode tap for the most up to date releases. The official `brew install opencode` formula is maintained by the Homebrew team and is updated less frequently.
+  > We recommend using the Homebrew tap above for the most up to date releases. The official `brew install opencode` formula is maintained by the Homebrew team and is updated less frequently.
 
 - **Installing on Arch Linux**
 
@@ -91,7 +91,7 @@ You can also install it with the following commands:
 #### Windows
 
 :::tip[Recommended: Use WSL]
-For the best experience on Windows, we recommend using [Windows Subsystem for Linux (WSL)](/docs/windows-wsl). It provides better performance and full compatibility with OpenCode's features.
+For the best experience on Windows, we recommend using [Windows Subsystem for Linux (WSL)](/docs/windows-wsl). It provides better performance and full compatibility with OpenWriter's features.
 :::
 
 - **Using Chocolatey**
@@ -124,7 +124,7 @@ For the best experience on Windows, we recommend using [Windows Subsystem for Li
   docker run -it --rm ghcr.io/anomalyco/opencode
   ```
 
-Support for installing OpenCode on Windows using Bun is currently in progress.
+Support for installing OpenWriter on Windows using Bun is currently in progress.
 
 You can also grab the binary from the [Releases](https://github.com/anomalyco/opencode/releases).
 
@@ -132,13 +132,13 @@ You can also grab the binary from the [Releases](https://github.com/anomalyco/op
 
 ## Configure
 
-With OpenCode you can use any LLM provider by configuring their API keys.
+With OpenWriter you can use any LLM provider by configuring their API keys.
 
-If you are new to using LLM providers, we recommend using [OpenCode Zen](/docs/zen).
-It's a curated list of models that have been tested and verified by the OpenCode
+If you are new to using LLM providers, we recommend using [OpenWriter Zen](/docs/zen).
+It's a curated list of models that have been tested and verified by the OpenWriter
 team.
 
-1. Run the `/connect` command in the TUI, select opencode, and head to [opencode.ai/auth](https://opencode.ai/auth).
+1. Run the `/connect` command in the workspace, select OpenWriter, and head to [openwriter.ai/auth](https://openwriter.ai/auth).
 
    ```txt
    /connect
@@ -161,71 +161,71 @@ Alternatively, you can select one of the other providers. [Learn more](/docs/pro
 
 ## Initialize
 
-Now that you've configured a provider, you can navigate to a project that
-you want to work on.
+Now that you've configured a provider, you can navigate to a content workspace that
+you want to work in.
 
 ```bash
-cd /path/to/project
+cd /path/to/workspace
 ```
 
-And run OpenCode.
+And run OpenWriter.
 
 ```bash
 opencode
 ```
 
-Next, initialize OpenCode for the project by running the following command.
+Next, initialize OpenWriter for the workspace by running the following command.
 
 ```bash frame="none"
 /init
 ```
 
-This will get OpenCode to analyze your project and create an `AGENTS.md` file in
-the project root.
+This will get OpenWriter to analyze your workspace and create an `AGENTS.md` file in
+the workspace root.
 
 :::tip
-You should commit your project's `AGENTS.md` file to Git.
+You should commit your workspace's `AGENTS.md` file to Git.
 :::
 
-This helps OpenCode understand the project structure and the coding patterns
-used.
+This helps OpenWriter understand the workspace structure, voice guide, and editorial
+patterns you use.
 
 ---
 
 ## Usage
 
-You are now ready to use OpenCode to work on your project. Feel free to ask it
+You are now ready to use OpenWriter to work on your drafts. Feel free to ask it
 anything!
 
-If you are new to using an AI coding agent, here are some examples that might
+If you are new to using an AI writing agent, here are some examples that might
 help.
 
 ---
 
 ### Ask questions
 
-You can ask OpenCode to explain the codebase to you.
+You can ask OpenWriter to explain a draft or summarize a source.
 
 :::tip
-Use the `@` key to fuzzy search for files in the project.
+Use the `@` key to fuzzy search for files in the workspace.
 :::
 
-```txt frame="none" "@packages/functions/src/api/index.ts"
-How is authentication handled in @packages/functions/src/api/index.ts
+```txt frame="none" "@briefs/launch.md"
+Summarize the audience and key messages in @briefs/launch.md
 ```
 
-This is helpful if there's a part of the codebase that you didn't work on.
+This is helpful if there's a part of the workspace that you didn't write.
 
 ---
 
-### Add features
+### Create a brief
 
-You can ask OpenCode to add new features to your project. Though we first recommend asking it to create a plan.
+You can ask OpenWriter to plan a new article. We recommend starting with a brief.
 
 1. **Create a plan**
 
-   OpenCode has a _Plan mode_ that disables its ability to make changes and
-   instead suggest _how_ it'll implement the feature.
+   OpenWriter has a _Plan mode_ that disables its ability to make changes and
+   instead suggests _how_ it'll approach the piece.
 
    Switch to it using the **Tab** key. You'll see an indicator for this in the lower right corner.
 
@@ -236,74 +236,86 @@ You can ask OpenCode to add new features to your project. Though we first recomm
    Now let's describe what we want it to do.
 
    ```txt frame="none"
-   When a user deletes a note, we'd like to flag it as deleted in the database.
-   Then create a screen that shows all the recently deleted notes.
-   From this screen, the user can undelete a note or permanently delete it.
+   Write a 1,200-word launch post for our new API. The audience is
+   technical content leads. Use the customer interviews in sources/
+   and keep the voice from voice.md.
    ```
 
-   You want to give OpenCode enough details to understand what you want. It helps
-   to talk to it like you are talking to a junior developer on your team.
+   You want to give OpenWriter enough details to understand the brief. It helps
+   to talk to it like you are talking to an editor on your team.
 
    :::tip
-   Give OpenCode plenty of context and examples to help it understand what you
+   Give OpenWriter plenty of context and examples to help it understand what you
    want.
    :::
 
 2. **Iterate on the plan**
 
-   Once it gives you a plan, you can give it feedback or add more details.
+   Once it gives you an outline, you can give it feedback or add more details.
 
    ```txt frame="none"
-   We'd like to design this new screen using a design I've used before.
-   [Image #1] Take a look at this image and use it as a reference.
+   Move the pricing section after the customer story. Use this
+   screenshot as a reference for the tone. [Image #1]
    ```
 
    :::tip
-   Drag and drop images into the terminal to add them to the prompt.
+   Drag and drop images into the workspace to add them to the prompt.
    :::
 
-   OpenCode can scan any images you give it and add them to the prompt. You can
-   do this by dragging and dropping an image into the terminal.
+   OpenWriter can scan any images you give it and add them to the prompt. You can
+   do this by dragging and dropping an image into the workspace.
 
-3. **Build the feature**
+3. **Draft the article**
 
-   Once you feel comfortable with the plan, switch back to _Build mode_ by
+   Once you feel comfortable with the outline, switch back to _Build mode_ by
    hitting the **Tab** key again.
 
    ```bash frame="none"
    <TAB>
    ```
 
-   And asking it to make the changes.
+   And asking it to write the draft.
 
    ```bash frame="none"
-   Sounds good! Go ahead and make the changes.
+   Sounds good! Go ahead and draft the article.
    ```
 
 ---
 
 ### Make changes
 
-For more straightforward changes, you can ask OpenCode to directly build it
-without having to review the plan first.
+For more straightforward edits, you can ask OpenWriter to directly revise a
+draft without reviewing the plan first.
 
-```txt frame="none" "@packages/functions/src/settings.ts" "@packages/functions/src/notes.ts"
-We need to add authentication to the /settings route. Take a look at how this is
-handled in the /notes route in @packages/functions/src/notes.ts and implement
-the same logic in @packages/functions/src/settings.ts
+```txt frame="none" "@drafts/launch.md" "@voice.md"
+Tighten the introduction in @drafts/launch.md. Match the voice
+guide in @voice.md and keep the customer quotes intact.
 ```
 
-You want to make sure you provide a good amount of detail so OpenCode makes the right
+You want to make sure you provide a good amount of detail so OpenWriter makes the right
 changes.
+
+---
+
+### Humanize and optimize
+
+Ask OpenWriter to rewrite AI-sounding passages in your voice, then run an SEO pass.
+
+```txt frame="none" "@drafts/launch.md"
+Humanize the second section. Remove the generic transitions and
+keep the meaning. Then suggest a title, meta description, and slug.
+```
+
+OpenWriter can also check grammar, clarity, and consistency across a long draft.
 
 ---
 
 ### Undo changes
 
-Let's say you ask OpenCode to make some changes.
+Let's say you ask OpenWriter to make some changes.
 
-```txt frame="none" "@packages/functions/src/api/index.ts"
-Can you refactor the function in @packages/functions/src/api/index.ts?
+```txt frame="none" "@drafts/launch.md"
+Can you rewrite the opening in @drafts/launch.md?
 ```
 
 But you realize that it is not what you wanted. You **can undo** the changes
@@ -313,14 +325,14 @@ using the `/undo` command.
 /undo
 ```
 
-OpenCode will now revert the changes you made and show your original message
+OpenWriter will now revert the changes you made and show your original message
 again.
 
-```txt frame="none" "@packages/functions/src/api/index.ts"
-Can you refactor the function in @packages/functions/src/api/index.ts?
+```txt frame="none" "@drafts/launch.md"
+Can you rewrite the opening in @drafts/launch.md?
 ```
 
-From here you can tweak the prompt and ask OpenCode to try again.
+From here you can tweak the prompt and ask OpenWriter to try again.
 
 :::tip
 You can run `/undo` multiple times to undo multiple changes.
@@ -336,25 +348,25 @@ Or you **can redo** the changes using the `/redo` command.
 
 ## Share
 
-The conversations that you have with OpenCode can be [shared with your
+The drafts that you work on with OpenWriter can be [shared with your
 team](/docs/share).
 
 ```bash frame="none"
 /share
 ```
 
-This will create a link to the current conversation and copy it to your clipboard.
+This will create a link to the current session and copy it to your clipboard.
 
 :::note
-Conversations are not shared by default.
+Sessions are not shared by default.
 :::
 
-Here's an [example conversation](https://opencode.ai/s/4XP1fce5) with OpenCode.
+Here's an [example session](https://openwriter.ai/s/4XP1fce5) with OpenWriter.
 
 ---
 
 ## Customize
 
-And that's it! You are now a pro at using OpenCode.
+And that's it! You are now a pro at using OpenWriter.
 
-To make it your own, we recommend [picking a theme](/docs/themes), [customizing the keybinds](/docs/keybinds), [configuring code formatters](/docs/formatters), [creating custom commands](/docs/commands), or playing around with the [OpenCode config](/docs/config).
+To make it your own, we recommend [picking a theme](/docs/themes), [customizing the keybinds](/docs/keybinds), [configuring style formatters](/docs/formatters), [creating custom commands](/docs/commands), or playing around with the [OpenWriter config](/docs/config).

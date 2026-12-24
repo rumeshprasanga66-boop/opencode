@@ -3,13 +3,13 @@ title: Network
 description: Configure proxies and custom certificates.
 ---
 
-OpenCode supports standard proxy environment variables and custom certificates for enterprise network environments.
+OpenWriter supports standard proxy environment variables and custom certificates for enterprise network environments.
 
 ---
 
 ## Proxy
 
-OpenCode respects standard proxy environment variables.
+OpenWriter respects standard proxy environment variables.
 
 ```bash
 # HTTPS proxy (recommended)
@@ -39,7 +39,7 @@ export HTTPS_PROXY=http://username:password@proxy.example.com:8080
 ```
 
 :::caution
-Avoid hardcoding passwords. Use environment variables or secure credential storage.
+Avoid hardwriting passwords. Use environment variables or secure credential storage.
 :::
 
 For proxies requiring advanced authentication like NTLM or Kerberos, consider using an LLM Gateway that supports your authentication method.
@@ -48,7 +48,7 @@ For proxies requiring advanced authentication like NTLM or Kerberos, consider us
 
 ## Custom certificates
 
-If your enterprise uses custom CAs for HTTPS connections, configure OpenCode to trust them.
+If your enterprise uses custom CAs for HTTPS connections, configure OpenWriter to trust them.
 
 ```bash
 export NODE_EXTRA_CA_CERTS=/path/to/ca-cert.pem

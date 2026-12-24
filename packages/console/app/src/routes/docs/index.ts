@@ -6,8 +6,10 @@ async function handler(evt: APIEvent) {
   const req = evt.request.clone()
   const url = new URL(req.url)
   const locale = localeFromRequest(req)
-  const host = Resource.App.stage === "production" ? "docs.opencode.ai" : "docs.dev.opencode.ai"
-  const targetUrl = `https://${host}${docs(locale, url.pathname)}${url.search}`
+  const host = Resource.App.stage === "production" ? "docs.openwriter.ai" : "docs.dev.openwriter.ai"
+  const origin = Resource.App.stage === "production" ? `https://${host}` : (import.meta.env.VITE_DOCS_ORIGIN ?? `https://${host}`)
+  const path = docs(locale, url.pathname)
+  const targetUrl = `${origin}${path === "/docs" ? "/docs/" : path}${url.search}`
 
   const headers = new Headers(req.headers)
   headers.set("accept-language", tag(locale))

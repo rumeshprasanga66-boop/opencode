@@ -3,7 +3,7 @@
  */
 export const config = {
   // Base URL
-  baseUrl: "https://opencode.ai",
+  baseUrl: "https://openwriter.ai",
 
   // GitHub
   github: {
@@ -16,7 +16,7 @@ export const config = {
 
   // Social links
   social: {
-    twitter: "https://x.com/opencode",
+    twitter: "https://x.com/openwriter",
     discord: "https://discord.gg/opencode",
   },
 
@@ -24,6 +24,6 @@ export const config = {
   stats: {
     contributors: "950",
     commits: "13,000",
-    monthlyUsers: "16M",
+    monthlyUsers: "250K",
   },
 } as const

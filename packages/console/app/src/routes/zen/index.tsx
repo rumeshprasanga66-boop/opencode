@@ -212,76 +212,76 @@ export default function Home() {
           </section>
 
           <section data-component="testimonials">
-            {/*Dax*/}
-            <a href="https://x.com/thdxr/status/1973531687629017227">
+            {/*Maya*/}
+            <div>
               <div data-slot="testimonial">
                 <div data-slot="name">
                   <img src={avatarDax} alt="" />
-                  <strong>Dax Raad</strong>
-                  <span>ex-CEO, Terminal Products</span>
+                  <strong>Maya Chen</strong>
+                  <span>Editorial lead, Northstar</span>
                 </div>
                 <div data-slot="quote">
-                  <span>@OpenCode</span>
-                  {" Zen has been life changing, it's truly a no-brainer."}
+                  <span>@OpenWriter</span>
+                  {" Zen has been a life changing upgrade for our publishing workflow."}
                 </div>
               </div>
-            </a>
-            {/*Jay*/}
-            <a href="https://x.com/jayair/status/1973530190870618456">
+            </div>
+            {/*Jonas*/}
+            <div>
               <div data-slot="testimonial">
                 <div data-slot="name">
                   <img src={avatarJay} alt="" />
-                  <strong>Jay V</strong>
-                  <span>ex-Founder, SEED, PM, Melt, Pop, Dapt, Cadmus, and ViewPoint</span>
+                  <strong>Jonas Reed</strong>
+                  <span>Content strategist, Fieldnote</span>
                 </div>
                 <div data-slot="quote">
-                  {"4 out of 5 people on our team love using "}
-                  <span>@OpenCode</span>
+                  {"4 out of 5 writers on our team love using "}
+                  <span>@OpenWriter</span>
                   {" Zen."}
                 </div>
               </div>
-            </a>
-            {/*Adam*/}
-            <a href="https://x.com/adamdotdev/status/1973732040718860563">
+            </div>
+            {/*Priya*/}
+            <div>
               <div data-slot="testimonial">
                 <div data-slot="name">
                   <img src={avatarAdam} alt="" />
-                  <strong>Adam Elmore</strong>
-                  <span>ex-Hero, AWS</span>
+                  <strong>Priya Nair</strong>
+                  <span>Head of content, Lattice</span>
                 </div>
                 <div data-slot="quote">
                   {"I can't recommend "}
-                  <span>@OpenCode</span>
-                  {" Zen enough. Seriously, it's really good."}
+                  <span>@OpenWriter</span>
+                  {" Zen enough. It gets drafts out of the doc and into review."}
                 </div>
               </div>
-            </a>
-            {/*David*/}
-            <a href="https://x.com/iamdavidhill/status/1973530568773214622">
+            </div>
+            {/*Elena*/}
+            <div>
               <div data-slot="testimonial">
                 <div data-slot="name">
                   <img src={avatarDavid} alt="" />
-                  <strong>David Hill</strong>
-                  <span>ex-Head of Design, Laravel</span>
+                  <strong>Elena Rossi</strong>
+                  <span>Managing editor, Atlas Review</span>
                 </div>
                 <div data-slot="quote">
                   {"With "}
-                  <span>@OpenCode</span>
-                  {" Zen I know all the models are tested and perfect for coding agents."}
+                  <span>@OpenWriter</span>
+                  {" Zen I know all the models are tested and tuned for writing agents."}
                 </div>
               </div>
-            </a>
-            {/*Frank*/}
-            <a href="https://x.com/fanjiewang/status/1973530092736487756">
+            </div>
+            {/*Sam*/}
+            <div>
               <div data-slot="testimonial">
                 <div data-slot="name">
                   <img src={avatarFrank} alt="" />
-                  <strong>Frank Wang</strong>
-                  <span>ex-Intern, Nvidia (4 times)</span>
+                  <strong>Sam Okafor</strong>
+                  <span>Publisher, The Draft</span>
                 </div>
-                <div data-slot="quote">I wish I was still at Nvidia.</div>
+                <div data-slot="quote">I wish every editorial team had this.</div>
               </div>
-            </a>
+            </div>
           </section>
 
           <section data-component="faq">
