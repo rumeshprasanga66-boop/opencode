@@ -1,10 +1,9 @@
 <svg width="22" height="26" viewBox="0 0 22 26" fill="none" xmlns="http://www.w3.org/2000/svg">
-<path d="M15 7H7V19H15V7ZM19 23H3V3H19V23Z" fill="url(#paint0_linear_1311_94922)" stroke="#F1ECEC"/>
-<path d="M3 0V26M19 0V26M15 0V26M7 0V26M0 3H22M0 7H22M0 19H22M0 23H22" stroke="#4B4646" stroke-opacity="0.4"/>
-<defs>
-<linearGradient id="paint0_linear_1311_94922" x1="11" y1="3" x2="11" y2="23" gradientUnits="userSpaceOnUse">
-<stop stop-color="#1B1818"/>
-<stop offset="1" stop-color="#2D2828"/>
-</linearGradient>
-</defs>
+<rect x="3" y="3" width="16" height="20" stroke="#F1ECEC" stroke-width="2" fill="none"/>
+<line x1="3" y1="7" x2="19" y2="7" stroke="#F1ECEC" stroke-width="1" opacity="0.6"/>
+<line x1="3" y1="13" x2="19" y2="13" stroke="#F1ECEC" stroke-width="1" opacity="0.6"/>
+<line x1="3" y1="19" x2="19" y2="19" stroke="#F1ECEC" stroke-width="1" opacity="0.6"/>
+<line x1="8" y1="3" x2="8" y2="23" stroke="#F1ECEC" stroke-width="1" opacity="0.6"/>
+<line x1="14" y1="3" x2="14" y2="23" stroke="#F1ECEC" stroke-width="1" opacity="0.6"/>
+<rect x="8" y="7" width="6" height="6" fill="#F1ECEC" opacity="0.35"/>
 </svg>

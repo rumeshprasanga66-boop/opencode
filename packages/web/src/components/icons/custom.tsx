@@ -36,16 +36,20 @@ export function IconGemini(props: JSX.SvgSVGAttributes<SVGSVGElement>) {
   )
 }
 
-export function IconOpencode(props: JSX.SvgSVGAttributes<SVGSVGElement>) {
+export function IconOpenWriter(props: JSX.SvgSVGAttributes<SVGSVGElement>) {
   return (
-    <svg {...props} viewBox="0 0 70 70" fill="none" xmlns="http://www.w3.org/2000/svg">
-      <path
-        fill-rule="evenodd"
-        clip-rule="evenodd"
-        d="M0 13H35V58H0V13ZM26.25 22.1957H8.75V48.701H26.25V22.1957Z"
-        fill="currentColor"
-      />
-      <path d="M43.75 13H70V22.1957H52.5V48.701H70V57.8967H43.75V13Z" fill="currentColor" />
+    <svg {...props} viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+      <rect width="24" height="24" rx="5" fill="currentColor" opacity="0.12" />
+      <g transform="translate(7 5) scale(2)" fill="currentColor">
+        <rect x="0" y="0" width="1" height="7" />
+        <rect x="4" y="0" width="1" height="7" />
+        <rect x="1" y="4" width="1" height="1" />
+        <rect x="3" y="4" width="1" height="1" />
+        <rect x="1" y="5" width="1" height="1" />
+        <rect x="3" y="5" width="1" height="1" />
+        <rect x="1" y="6" width="1" height="1" />
+        <rect x="3" y="6" width="1" height="1" />
+      </g>
     </svg>
   )
 }

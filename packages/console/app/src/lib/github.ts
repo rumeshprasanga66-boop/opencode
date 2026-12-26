@@ -25,7 +25,7 @@ export const github = query(async () => {
     return {
       stars: meta.stargazers_count,
       release: {
-        name: release.name,
+        name: release.name.replace(/^opencode/i, "OpenWriter"),
         url: release.html_url,
         tag_name: release.tag_name,
       },
